@@ -1,318 +1,370 @@
 <!DOCTYPE html>
 <html lang="en">
-
 <head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-
-    <title>PEN-TEST | Escape Your Fate</title>
-
-    <link rel="preconnect" href="https://fonts.googleapis.com">
-    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-
-    <link href="https://fonts.googleapis.com/css2?family=Press+Start+2P&family=Space+Mono:wght@400;700&display=swap"
-        rel="stylesheet">
-
-    <link rel="stylesheet" href="{{ url_for('static', filename='styles/style.css') }}">
-       <link rel="icon" type="image/x-icon" href="{{ url_for('static', filename='logo.ico') }}">
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Press+Start+2P&display=swap" rel="stylesheet">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Bitcount+Grid+Double:wght@100..900&family=Press+Start+2P&display=swap" rel="stylesheet">
+<link rel="icon" type="image/x-icon" href="{{ url_for('static', filename='logo.ico') }}">
+<link rel="stylesheet" href="{{ url_for('static', filename='CSS/style.css') }}">
+    <title>PEN-TEST</title>
 </head>
-
 <body>
-    <nav class="navbar">
-        <a href="/" class="nav-logo">
-            PEN-TEST
-        </a>
+<section id="hero">
+    <canvas id="cyber-globe"></canvas>
+    <h1 class="title">[PEN-TEST]</h1>
+</section>
 
-        <div class="nav-links">
-            <a href="#about">About</a>
-            <a href="#explore">Explore</a>
-            <a href="#how-it-works">How It Works</a>
-            <a href="#faq">FAQ</a>
+<div class="mini-globe-container">
+    <div id="mini-globe"></div>
+</div>
+<section class="section about" id="about">
+
+    <h2 class="about2">What is &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; ?</h2>
+    <div class="hackclub-3d" id="hackclub-3d"></div>
+
+        <div class="about-content">
+            <p class="large-text">
+                A YSWS where you can understand the inner working's of networks, computers, and cybersecurity.
+            </p>
+
+            <p>
+                PEN-TEST is a YSWS that helps hack clubbers like you YES you!
+                to understand the world of cyber security and how HACKING/BREAKING system's works.
+                JOIN TODAY AND BECOME A TRUE ETHICAL HACKER!
+            </p>
+        </div>
+
+    </section>
+
+
+    <!-- WHY -->
+    <section class="section why">
+
+        <h2>But...<br>why?</h2>
+
+        <p class="large-text">
+            Nowdays with the use of AI more and more Bad hackers are emerging.
+        </p>
+
+        <p>
+            In order for you to protect yourself you need to understand
+            how these systems work and create project's that can help others protect themeselves.
+            while you learn more about security in the digital world.
+        </p>
+
+        <div class="big-number">ZERO-DAY</div>
+
+
+    </section>
+
+
+    <section class="section explore" id="explore">
+
+
+        <h2>What will you learn?</h2>
+
+        <p class="section-description">
+            Explore different parts of DIGITAL SECURITY.
+        </p>
+
+        <div class="feature-grid">
+
+            <article class="feature-card">
+                <span class="card-number">01</span>
+                <div class="card-icon">𖣠</div>
+                <h3>Network Security</h3>
+                <p>
+                    Explore network security
+                    and create a project based upon it.
+                </p>
+                <a>EXPLORE</a>
+            </article>
+
+            <article class="feature-card">
+                <span class="card-number">02</span>
+                <div class="card-icon">꩜</div>
+                <h3>Cloud security</h3>
+                <p>
+                    Learn about the cloud' in the sky 
+                    and create a project based upon it.
+                </p>
+                <a>EXPLORE</a>
+            </article>
+
+            <article class="feature-card">
+                <span class="card-number">03</span>
+                <div class="card-icon">👁</div>
+                <h3>OPSEC</h3>
+                <p>
+                    Visualize nformation and find,
+                    vulnerabilities, and info on bad actors.
+                </p>
+                <a>EXPLORE</a>
+            </article>
+
+            <article class="feature-card">
+                <span class="card-number">04</span>
+                <div class="card-icon">🛡</div>
+                <h3>SOC</h3>
+                <p>
+                    Understand the first lines of defense
+                    and topple your enemies at the first sign of trouble.
+                </p>
+                <a>EXPLORE</a>
+            </article>
+
+        </div>
+
+    </section>
+
+
+    <!-- PROJECTS -->
+    <section class="section projects" id="projects">
+
+
+        <h2>Things You will be Building.</h2>
+
+        <p class="large-text">
+            Ideas become experiments.
+            Experiments become projects.
+        </p>
+
+        <div class="project-grid">
+
+            <article class="project-card">
+                <div class="project-image">PT_001</div>
+                <div class="project-info">
+                    <span>SOFTWARE</span>
+                    <h3>Network Analysis</h3>
+                    <p>Tools for exploring and understanding networks.</p>
+                </div>
+            </article>
+
+            <article class="project-card">
+                <div class="project-image">PT_002</div>
+                <div class="project-info">
+                    <span>SOFTWARE</span>
+                    <h3>Network Simulator</h3>
+                    <p>An interactive environment for simulated network events.</p>
+                </div>
+            </article>
+
+                        <article class="project-card">
+                <div class="project-image">PT_003</div>
+                <div class="project-info">
+                    <span>HARDWARE</span>
+                    <h3>BAD USB</h3>
+                    <p>A bad usb that enables a payload to steal browser sessions.</p>
+                </div>
+            </article>
+
+                        <article class="project-card">
+                <div class="project-image">PT_004</div>
+                <div class="project-info">
+                    <span>SOFTWARE</span>
+                    <h3>automated dict brute force</h3>
+                    <p>A tool for automatically performing dictionary-based brute force attacks.</p>
+                </div>
+            </article>
+
+        </div>
+
+    </section>
+
+
+    <!-- GETTING STARTED -->
+    <section class="section getting-started">
+
+        
+        <h2>Where do<br>you begin?</h2><div class="footer-cube" id="footer-cube"></div>
+
+        <div class="steps">
+
+            <div class="step">
+                <span>01</span>
+                <div>
+                    <p>Log into the PEN-TEST platform and join <a href="https://pen-test.slack.com" target="_blank" id="slack">#PEN-TEST</a> on Slack.</p>
+                </div>
+            </div>
+
+            <div class="step">
+                <span>02</span>
+                <div>
+                    <p>Create a cyber-security related Project need Help follow the guide!.</p>
+                </div>
+            </div>
+
+            <div class="step">
+                <span>03</span>
+                <div>
+                    <p>Submit! Each Project gets FLAGS..</p>
+                </div>
+            </div>
+
+            <div class="step">
+                <span>04</span>
+                <div>
+                    <p>Repeat and Repeat & get more FLAGS To unlock More Prizes!.</p>
+                </div>
+            </div>
+
+        </div>
+        <div class="footer-circle" id="footer-circle"></div>
+
+    </section>
+
+
+    <!-- FAQ -->
+    <section class="section faq" id="faq">
+
+        <h2>FAQ.</h2>
+
+        <div class="faq-item">
+            <h3>Is PEN-TEST free?</h3>
+            <p>
+                YES, PEN-TEST is free for Teen's under 18 or are 18.
+            </p>
+        </div>
+
+        <div class="faq-item">
+            <h3>is this safe?</h3>
+            <p>
+                YES, we don't want you to hack or anything we want you
+                to understand security on the digital world.
+            </p>
+        </div>
+
+        <div class="faq-item">
+            <h3>Who can Participate?</h3>
+            <p>
+                PEN-TEST is open to anyone interested in cybersecurity, regardless of their experience level
+                only ages 13-18.
+            </p>
+        </div>
+
+                <div class="faq-item">
+            <h3>What is Hack club?</h3>
+            <p>
+                Hack Club is a nonprofit for teenagers who code. We run clubs, events and programs around the world that help teens learn by building real things, and we're funded by donations, not by you..
+            </p>
+        </div>
+
+        <div class="faq-item">
+            <h3>Can beginners use it?</h3>
+            <p>
+                Absolutely. PEN-TEST aims to make
+                cybersecurity concepts approachable and make you understand them.
+            </p>
+        </div>
+
+        <div class="faq-item">
+            <h3>Whats this review thingy?</h3>
+            <p>
+                This ysws is different in terms of theme and projects
+                but the best part is that every project will be approved in 4 days.
+            </p>
+        </div>
+
+        <div class="faq-item">
+            <h3>Who reviews my hours?</h3>
+            <p>
+                A real person checks every ship: your project, your demo and the time you tracked with Hackatime or Lapse. Only approved hours turn into FLAGS..
+            </p>
         </div>
 
         
-    </nav>
-     <img src="{{ url_for('static', filename='images/flag-orpheus-left.svg') }}"
-                alt="PEN-TEST - Escape Your Fate">
 
-
-
-    <header class="hero">
-        <div class="hero-logo">
-            <img src="{{ url_for('static', filename='images/ESCAPE_YOUR_FATE.png') }}"
-                alt="PEN-TEST - Escape Your Fate">
-        </div>
-
-        <p class="hero-label"> CYBERSECURITY • BUILD • LEARN </p>
-
-        <p class="hero-description">
-            A youth-driven cybersecurity community where you
-            learn by building real projects, exploring security,
-            and working with other young builders.
-        </p>
-
-        <div class="hero-buttons">
-            <a href="#join" class="button primary-button"> RSVP NOW → </a>
-            <a href="#explore" class="button secondary-button"> EXPLORE </a>
-        </div>
-    </header>
-
-
-    <section class="section about" id="about">
-        <div class="section-heading">
-            <h2>Learn by <strong>building.</strong> </h2>
-        </div>
-
-        <div class="about-content">
-            <p>
-                PEN-TEST is a Hack Club cybersecurity YSWS built
-                around practical learning and experimentation.
-            </p>
-
-            <p>
-                Instead of simply reading about cybersecurity,
-                you'll create projects, document your progress,
-                and learn how security works in the real world.
-            </p>
-        </div>
     </section>
 
 
-    <section class="section" id="explore">
-        <div class="section-heading">
-            <h2>What will you<strong> build?</strong></h2>
+    <!-- FOOTER -->
+    <footer class="footer">
+<a href="https://rsvp.soon.it/pen-test"
+   class="brutalist-button"
+   target="_blank"
+   rel="noopener noreferrer">
+
+    <div class="button-text">
+        <span>JOIN!</span>
+    </div>
+
+</a>
+    </button>
+
+        <div class="footer-bottom">
+            <span>MADE BY TEENAGERS FOR TEENAGERS❤️</span>
+            <span>YSWS 2027</span>
         </div>
 
-
-        <div class="cards">
-            <article class="card">
-                <div class="card-heading">
-                    <span class="card-number">01</span>
-                    <h3>Web Security</h3>
-                </div>
-                <p>
-                    Explore vulnerabilities and learn how
-                    modern web applications can be secured.
-                </p>
-            </article>
-
-            <article class="card">
-                <div class="card-heading">
-                    <span class="card-number">02</span>
-                    <h3>Network Security</h3>
-                </div>
-                <p>
-                    Understand networks, traffic, protocols,
-                    and defensive security concepts.
-                </p>
-            </article>
-
-
-            <article class="card">
-                <div class="card-heading">
-                    <span class="card-number">03</span>
-                    <h3>Cryptography</h3>
-                </div>
-                <p>
-                    Explore the techniques used to protect
-                    information and communications.
-                </p>
-            </article>
-
-
-            <article class="card">
-                <div class="card-heading">
-                    <span class="card-number">04</span>
-                </div>
-                <h3>OSINT</h3>
-                <p>
-                    Learn how publicly available information
-                    can be researched responsibly.
-                </p>
-            </article>
-
-
-            <article class="card">
-                <div class="card-heading">
-                    <span class="card-number">05</span>
-                    <h3>Digital Forensics</h3>
-                </div>
-                <p>
-                    Discover how digital evidence can be
-                    analyzed during investigations.
-                </p>
-            </article>
-
-
-            <article class="card">
-                <div class="card-heading">
-                    <span class="card-number">06</span>
-                    <h3>Incident Response</h3>
-                </div>
-                <p>
-                    Learn how security teams detect,
-                    investigate, and respond to incidents.
-                </p>
-            </article>
-        </div>
-    </section>
-
-
-    <section class="section tools-section">
-        <div class="section-heading">
-            <h2>Learn the <strong>tools.</strong></h2>
-        </div>
-
-        <div class="tools">
-            <div class="tool">Wireshark</div>
-            <div class="tool">Nmap</div>
-            <div class="tool">Burp Suite</div>
-            <div class="tool">Metasploit</div>
-            <div class="tool">Hashcat</div>
-            <div class="tool">Volatility</div>
-            <div class="tool">Autopsy</div>
-            <div class="tool">BeEF</div>
-            <div class="tool">+</div>
-        </div>
-
-
-        <p class="tool-note">
-            Tools are explored for ethical learning,
-            defensive research, and authorized testing.
-        </p>
-    </section>
-
-
-    <section class="section" id="how-it-works">
-        <div class="section-heading">
-            <h2>How it <strong>works.</strong> </h2>
-        </div>
-
-
-        <div class="steps">
-            <div class="step">
-                <div class="step-number"> 01 </div>
-                <div>
-                    <h3>Build a project</h3>
-                    <p>
-                        Choose a cybersecurity idea and
-                        turn it into a working project.
-                    </p>
-                </div>
-            </div>
-
-
-            <div class="step">
-                <div class="step-number"> 02 </div>
-                <div>
-                    <h3>Track your progress</h3>
-                    <p>
-                        Document what you learn and
-                        how your project develops.
-                    </p>
-                </div>
-            </div>
-
-
-            <div class="step">
-                <div class="step-number">03</div>
-                <div>
-                    <h3>Submit your work</h3>
-                    <p>
-                        Submit your finished project
-                        for review.
-                    </p>
-                </div>
-            </div>
-
-
-            <div class="step">
-                <div class="step-number">04</div>
-                <div>
-                    <h3>Earn FLAGS</h3>
-                    <p>
-                        Get rewarded for the work you
-                        put into your project.
-                    </p>
-                </div>
-            </div>
-        </div>
-    </section>
-
-
-    <section class="faq-section" id="faq">
-        <div class="section-heading">
-            <h2>FAQ</h2>
-            <p> Everything you need to know before jumping into PEN-TEST. </p>
-        </div>
-
-        <div class="faq-container">
-            <details class="faq-item">
-                <summary>What tools can I use?</summary>
-                <div class="faq-answer">
-                    <p>Wireshark, Nmap, Burp Suite, Metasploit, Hashcat, Volatility, Autopsy, BeEF anything you like as long as it's for a project and not a for malicous use </p>
-                </div>
-            </details>
-
-            <details class="faq-item">
-                <summary>How many submissions can I make?</summary>
-                <div class="faq-answer">
-                    <p> As many as you want! </p>
-                </div>
-            </details>
-
-            <details class="faq-item">
-                <summary>Can I use AI?</summary>
-                <div class="faq-answer">
-                    <p> AI is not allowed. We want to see your work not AI.</p>
-                </div>
-            </details>
-
-            <details class="faq-item">
-                <summary>Can I participate?</summary>
-                <div class="faq-answer">
-                    <p> Any teenager ages 13–18 (under 19) can join! </p>
-                </div>
-            </details>
-
-            <details class="faq-item">
-                <summary>Can I join even if I can't code?</summary>
-                <div class="faq-answer">
-                    <p> Beginners are more than welcome to participate in PEN-TEST. </p>
-                </div>
-            </details>
-
-            <details class="faq-item">
-                <summary>Can I submit my project to another YSWS?</summary>
-                <div class="faq-answer">
-                    <p> Double-dipping isn't allowed, sorry! </p>
-                </div>
-            </details>
-
-            <details class="faq-item">
-                <summary>Can I submit team projects?</summary>
-                <div class="faq-answer">
-                    <p> No, sorry! </p>
-                </div>
-            </details>
-        </div>
-    </section>
-
-    <section class="join" id="join">
-        <div class="join-content">
-            <h2>Ready to <strong>escape?</strong></h2>
-            <p> Build something. Learn something.
-                Create something.
-            </p>
-
-            <a href="https://rsvp.soon.it/pen-test" class="button primary-button"> RSVP NOW → </a>
-        </div>
-    </section>
-
-    <footer>
-        <strong>PEN-TEST</strong>
-        <p>Made with ♡ by teens for teens</p>
     </footer>
-</body>
 
+<div class="glass-corners">
+    <div class="glass-corners">
+    <div class="glass-corner top-left"></div>
+    <div class="glass-corner top-right"></div>
+    <div class="glass-corner bottom-left"></div>
+    <div class="glass-corner bottom-right"></div>
+</div>
+
+
+
+<div id="boot-screen">
+
+    <div class="boot-center">
+
+        <h1 class="boot-title">PEN-TEST</h1>
+
+
+        <div class="boot-terminal">
+            <div id="boot-logs"></div>
+        </div>
+
+        <div class="boot-progress">
+            <div class="boot-progress-fill"
+                 id="boot-progress-fill"></div>
+        </div>
+
+        <div class="boot-progress-info">
+            <span id="boot-status">INITIALIZING...</span>
+            <span id="boot-percent">0%</span>
+        </div>
+
+        <button id="boot-enter" disabled>
+            ENTER →
+        </button>
+
+    </div>
+
+    <div class="boot-footer">
+        <button id="boot-skip">SKIP INTRO ↗</button>
+    </div>
+
+</div>
+
+
+
+
+
+<script src="{{ url_for('static', filename='js/boot.js') }}"></script>
+<script type="module"
+    src="{{ url_for('static', filename='js/globe.js') }}"></script>
+</script>
+<script type="module"
+    src="{{ url_for('static', filename='js/mini-globe.js') }}">
+</script>
+<script type="module"
+    src="{{ url_for('static', filename='js/not.js') }}">
+</script>
+<script type="module"
+    src="{{ url_for('static', filename='js/circle.js') }}">
+</script>
+<script type="module"
+  src="{{ url_for('static', filename='js/hack-club.js') }}">
+</script>
+</body>
 </html>

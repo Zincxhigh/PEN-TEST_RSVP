@@ -4,30 +4,19 @@
 
 Welcome to **PEN-TEST**, a youth-driven cybersecurity community where teenagers explore, learn, and innovate in the world of application security.
 
-## What We Do
+## What is this? 
 
 PEN-TEST is a hackclub dedicated to developing practical cybersecurity projects. Members collaborate on real-world problems, from vulnerability assessments to security tool development, while building expertise in ethical hacking and defensive security practices.
 
 ## Why Join?
 
-- **Build Real Skills** - Work on hands-on cybersecurity projects that matter
-- **Learn from Peers** - Collaborate with like-minded teenagers passionate about security
-- **Get Recognized** - Earn badges, certificates, and rewards for completed projects
-- **Make an Impact** - Contribute to securing applications and systems
+If you are someone who is fascinated by how things like Networks and security work in the digital world then this is the best place for you to start your Cyber journey as you have seen more and more attacks are happening around the world and new hacks like zero-day and Malvertising in order to protect yourselve and others data you need to understand how these hacks occur and put a stop to it.
 
 ## Project Categories
 
-We focus on various areas including:
-- Web application security 
-- penetration testing Tools
-- Cryptography Tools
-- OSINT Tools
-- Infosec Tools
-- Forensic Tools
-- Security automation tools
+Anything related to cyber security like Your own network,VPS,Firewall or anything like that is accepted here just remmeber that its related to security.
 
 ## Getting Started
 
-Interested in joining? We meet regularly to brainstorm ideas, share knowledge, and work on our next big project. Whether you're a beginner or experienced, there's a place for you in PEN-TEST.
+Go to the mock website and RVSP the more the merrier.
 
-**Let's secure the future, together.**

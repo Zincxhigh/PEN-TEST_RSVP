@@ -6,25 +6,17 @@ const container = document.getElementById('footer-cube');
 if (container) {
     const scene = new THREE.Scene();
 
-    const camera = new THREE.PerspectiveCamera(
-        45, 1, 0.1, 100
-    );
+    const camera = new THREE.PerspectiveCamera(45, 1, 0.1, 100);
     camera.position.z = 5;
 
-    const renderer = new THREE.WebGLRenderer({
-        alpha: true,
-        antialias: true
-    });
+    const renderer = new THREE.WebGLRenderer({alpha: true,antialias: true});
 
     renderer.setPixelRatio(Math.min(window.devicePixelRatio, 2));
     container.appendChild(renderer.domElement);
 
     const geometry = new THREE.TorusKnotGeometry(0.7, 0.2, 100, 16);
 
-    const material = new THREE.MeshBasicMaterial({
-        color: 0xeFFFFFF,
-        wireframe: true
-    });
+    const material = new THREE.MeshBasicMaterial({color: 0xeFFFFFF,wireframe: true});
 
     const cube = new THREE.Mesh(geometry, material);
     scene.add(cube);
